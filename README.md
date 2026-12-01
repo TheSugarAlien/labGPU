@@ -54,7 +54,3 @@ scripts/demo.sh      demo na prezentację
 scripts/plot.py      wykresy z plików CSV
 results/             wyniki pomiarów i wykresy
 ```
-
-## Wyniki
-
-_(do uzupełnienia po uruchomieniu `./scripts/run_bench.sh`)_
