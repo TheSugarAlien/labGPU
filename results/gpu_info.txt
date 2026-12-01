@@ -1,0 +1,14 @@
+GPU 0: NVIDIA GeForce RTX 4060 Laptop GPU
+  compute capability:            8.9
+  multiprocesory (SM):           24
+  rozmiar warpu:                 32 wątki
+  maks. wątków na blok:          1024
+  maks. wątków na SM:            1536
+  maks. wątków naraz na karcie:  36 864
+  pamięć globalna:               7.7 GiB
+  szyna pamięci:                 128 bit
+  zegar pamięci:                 8001 MHz
+  teoretyczna przepustowość pamięci: 256.0 GB/s
+  cache L2:                      32 MiB
+CUDA runtime 13.5 | sterownik obsługuje CUDA do 13.4
+CPU: 12th Gen Intel(R) Core(TM) i7-12650H | wątki OpenMP: 16

@@ -1,0 +1,9 @@
+data: 2026-11-30 13:35
+CPU: 12th Gen Intel(R) Core(TM) i7-12650H
+RAM: 31Gi
+system: Fedora release 44 (Forty Four)
+nvcc: Build cuda_13.5.r13.5/compiler.39125733_0
+g++: g++ (GCC) 16.2.1 20260819 (Red Hat 16.2.1-2)
+
+name, driver_version, memory.total [MiB], pcie.link.gen.max, pcie.link.width.max
+NVIDIA GeForce RTX 4060 Laptop GPU, 615.78.08, 8188 MiB, 4, 8
